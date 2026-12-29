@@ -1,7 +1,7 @@
 import { NavLink, useNavigate, Link } from "react-router-dom";
 import { useAuth } from "../../../context/authContext/AuthContext";
 import styles from "./Sidebar.module.css";
-
+import Logo from "../../ui/logo/Logo";
 import { useState } from "react";
 import ConfirmDialog from "../../ui/confirmDialog/ConfirmDialog";
 
@@ -51,7 +51,7 @@ export default function Sidebar() {
     <>
       <aside className={styles.sidebar}>
         <Link to={"/"} className={styles.brand}>
-          Kestrel
+          <Logo />
         </Link>
 
         <nav className={styles.nav}>

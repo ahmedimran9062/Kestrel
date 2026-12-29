@@ -2,7 +2,7 @@ import { Link, NavLink } from "react-router-dom";
 import Button from "../../ui/button/Button";
 import styles from "./Navbar.module.css";
 import { useAuth } from "../../../context/authContext/AuthContext";
-
+import Logo from "../../ui/logo/Logo";
 function linkClass({ isActive }) {
   return isActive ? `${styles.link} ${styles.active}` : styles.link;
 }
@@ -16,7 +16,7 @@ export default function Navbar() {
     <header className={styles.bar}>
       <div className={styles.inner}>
         <Link className={styles.logo} to="/">
-          Kestrel
+          <Logo />
         </Link>
 
         <nav className={styles.links}>
