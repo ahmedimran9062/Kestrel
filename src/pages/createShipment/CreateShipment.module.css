@@ -1,0 +1,27 @@
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1-5);
+  margin-bottom: var(--space-3);
+  color: var(--color-text-soft);
+}
+
+.back:hover {
+  color: var(--color-ink);
+}
+
+.layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8);
+  align-items: flex-start;
+}
+
+.formCard {
+  flex: 1 1 var(--form-min-width);
+  min-width: 0;
+}
+.error {
+  padding: 0 var(--space-6) var(--space-6);
+  color: var(--color-danger);
+}

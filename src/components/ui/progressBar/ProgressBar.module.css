@@ -1,0 +1,32 @@
+.bar {
+  display: flex;
+  gap: 3px;
+}
+
+.bar span {
+  display: block;
+  width: var(--bar-segment);
+  height: var(--bar-height);
+  border-radius: 2px;
+  background-color: var(--bar-track);
+}
+
+.pending span:nth-child(-n + 1) {
+  background-color: var(--bar-pending);
+}
+
+.picked span:nth-child(-n + 2) {
+  background-color: var(--bar-picked);
+}
+
+.transit span:nth-child(-n + 3) {
+  background-color: var(--bar-transit);
+}
+
+.out span:nth-child(-n + 4) {
+  background-color: var(--bar-out);
+}
+
+.delivered span {
+  background-color: var(--bar-delivered);
+}

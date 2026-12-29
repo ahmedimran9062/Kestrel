@@ -1,0 +1,134 @@
+.hero {
+  background-color: var(--color-surface);
+  border-bottom: var(--border-width) solid var(--color-border);
+}
+
+.heroInner {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: var(--space-24) var(--space-10) var(--space-22);
+}
+
+.title {
+  font-size: var(--text-hero);
+  line-height: 1.04;
+  font-weight: 600;
+  letter-spacing: var(--tracking-tighter);
+}
+
+.title span {
+  display: block;
+}
+
+.lead {
+  margin-top: var(--space-5);
+  font-size: var(--text-lead);
+  line-height: 1.5;
+  color: var(--color-text-soft);
+  max-width: 52ch;
+}
+
+.quickTrack {
+  margin-top: var(--space-10);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  max-width: 700px;
+}
+
+.quickInput {
+  flex: 1 1 320px;
+  min-width: 0;
+  height: 56px;
+  border: var(--border-width) solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  padding: 0 var(--space-4-5);
+  font-size: var(--text-md);
+  background-color: var(--color-surface);
+}
+
+.alt {
+  margin-top: var(--space-5);
+  color: var(--color-text-soft);
+}
+
+.alt a {
+  color: var(--color-ink);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.services {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: var(--space-18) var(--space-10) var(--space-24);
+}
+
+.servicesTitle {
+  font-size: var(--text-xl);
+  font-weight: 600;
+  letter-spacing: var(--tracking-tight);
+  line-height: 1.2;
+}
+
+.grid {
+  margin-top: var(--space-8);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-10);
+}
+
+.service {
+  border-top: 2px solid var(--color-ink);
+  padding-top: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1-5);
+}
+
+.serviceName {
+  font-size: var(--text-lg);
+  font-weight: 600;
+}
+
+.serviceTime {
+  color: var(--color-text-muted);
+}
+
+.servicePrice {
+  margin-top: var(--space-2-5);
+  font-size: var(--text-lg);
+  font-weight: 500;
+}
+
+.serviceText {
+  margin-top: var(--space-1);
+  max-width: 34ch;
+  color: var(--color-text-soft);
+}
+
+@media (max-width: 860px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-8);
+  }
+}
+
+@media (max-width: 640px) {
+  .heroInner {
+    padding: var(--space-14) var(--space-4);
+  }
+
+  .title {
+    font-size: var(--text-hero-mobile);
+  }
+
+  .lead {
+    font-size: var(--text-md);
+  }
+
+  .services {
+    padding: var(--space-12) var(--space-4) var(--space-16);
+  }
+}

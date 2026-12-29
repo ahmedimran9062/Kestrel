@@ -1,0 +1,29 @@
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.status::before {
+  content: "";
+  width: var(--dot-size);
+  height: var(--dot-size);
+  border-radius: 50%;
+  background-color: currentColor;
+}
+
+.pending { color: var(--status-pending); }
+.picked { color: var(--status-picked); }
+.transit { color: var(--status-transit); }
+.out { color: var(--status-out); }
+.delivered { color: var(--status-delivered); }
+.cancelled { color: var(--status-cancelled); }
+
+.pill {
+  padding: var(--space-1-5) var(--space-3-5);
+  border-radius: var(--radius-full);
+  background-color: var(--color-pill-bg);
+  font-weight: 600;
+}

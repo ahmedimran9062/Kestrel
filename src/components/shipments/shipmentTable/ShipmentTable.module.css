@@ -1,0 +1,14 @@
+.name {
+  font-weight: 500;
+}
+
+.route {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1-5);
+}
+
+.routeText {
+  font-size: var(--text-sm);
+  color: var(--color-text-soft);
+}

@@ -1,0 +1,114 @@
+:root {
+  /* ---------- Colours ---------- */
+  --color-page: #f6f7f9; /* page background */
+  --color-surface: #ffffff; /* cards, sidebar, tables */
+
+  --color-ink: #16202e; /* main text, primary buttons, active nav */
+  --color-ink-hover: #2a3748; /* primary button on hover */
+  --color-text-soft: #4a5565; /* nav links, secondary text */
+  --color-text-muted: #5b6675; /* labels, captions, table headers */
+  --color-text-disabled: #8691a0;
+  --color-placeholder: #6b7686;
+
+  --color-border: #e2e6ec; /* card and sidebar borders */
+  --color-border-soft: #eef0f4; /* lines between table rows */
+  --color-border-strong: #8691a0; /* inputs and outlined buttons */
+  --color-divider: #d5dae2; /* lines between summary figures */
+  --color-overlay: rgba(22, 32, 46, 0.4); /* dark layer behind dialogs */
+  --color-hover: #f0f2f5; /* nav link / outlined button hover */
+  --color-hover-chip: #e9ecf1; /* filter chip hover */
+  --color-hover-row: #fafbfc; /* table row hover */
+  --color-selected-row: #eef2fb; /* admin: row being edited */
+  --color-avatar: #e8ecf2;
+  --color-focus: #2f5fe0; /* keyboard focus outline */
+  --color-danger: #b42318; /* delete button text */
+  --color-danger-hover: #fdecea;
+  --color-pill-bg: #eaf0fe; /* status pill on the track page */
+  --color-step-line: #dce1e8; /* unfinished part of the tracking stepper */
+  --color-timeline-dot: #b5bdc9; /* older updates in the timeline */
+
+  /* Status text colours */
+  --status-pending: #4a5565;
+  --status-picked: #8a5a00;
+  --status-transit: #1d4ed8;
+  --status-out: #0e7490;
+  --status-delivered: #1e7a4f;
+  --status-cancelled: #b42318;
+
+  /* Progress bar colours (the little bar in each table row) */
+  --bar-track: #dce1e8; /* empty part of the bar */
+  --bar-pending: #7b8696;
+  --bar-picked: #d99a1e;
+  --bar-transit: #2f5fe0;
+  --bar-out: #0e8aa8;
+  --bar-delivered: #2e8b5e;
+
+  /* ---------- Typography (font sizes in rem) ---------- */
+  --font-main: "Hanken Grotesk", system-ui, sans-serif;
+
+  --text-sm: 0.8125rem; /* 13px: captions, table headers */
+  --text-base: 0.875rem; /* 14px: body text */
+  --text-md: 1rem; /* 16px: card headings, big inputs */
+  --text-lead: 1.125rem; /* 18px: intro text on Home */
+  --text-lg: 1.25rem; /* 20px: logo, service names */
+  --text-xl: 1.75rem; /* 28px: page titles */
+  --text-2xl: 1.875rem; /* 30px: big numbers in admin cards */
+  --text-hero: 3.75rem; /* 60px: Home headline */
+  --text-hero-mobile: 2.5rem; /* 40px: Home headline on phones */
+  --text-404: 7.5rem; /* 120px: the 404 number */
+  --text-404-mobile: 5.5rem; /* 88px */
+
+  --leading-body: 1.45;
+  --tracking-tight: -0.02em;
+  --tracking-tighter: -0.035em; /* Home headline only */
+
+  /* ---------- Spacing (rem) ---------- */
+  --space-0-5: 0.125rem; /* 2px */
+  --space-1: 0.25rem; /* 4px */
+  --space-1-5: 0.375rem; /* 6px */
+  --space-2: 0.5rem; /* 8px */
+  --space-2-5: 0.625rem; /* 10px */
+  --space-3: 0.75rem; /* 12px */
+  --space-3-5: 0.875rem; /* 14px */
+  --space-4: 1rem; /* 16px */
+  --space-4-5: 1.125rem; /* 18px */
+  --space-5: 1.25rem; /* 20px */
+  --space-6: 1.5rem; /* 24px */
+  --space-7: 1.75rem; /* 28px */
+  --space-8: 2rem; /* 32px */
+  --space-10: 2.5rem; /* 40px */
+  --space-12: 3rem; /* 48px */
+  --space-14: 3.5rem; /* 56px */
+  --space-16: 4rem; /* 64px */
+  --space-18: 4.5rem; /* 72px */
+  --space-22: 5.5rem; /* 88px */
+  --space-24: 6rem; /* 96px */
+
+  /* ---------- Everything else in px ---------- */
+  --radius-sm: 8px; /* buttons, inputs, nav links */
+  --radius-md: 10px; /* big inputs, delivery type options */
+  --radius-lg: 12px; /* cards */
+  --radius-full: 999px; /* chips, pills, avatar */
+
+  --border-width: 1px;
+  --focus-width: 2px;
+
+  --sidebar-width: 232px;
+  --content-max: 1120px; /* Home and navbar width */
+  --track-max: 880px; /* Track page width */
+  --auth-max: 420px; /* login / register box */
+  --form-min-width: 560px;
+  --summary-width: 320px;
+
+  --height-input: 42px;
+  --height-button: 42px;
+  --height-small: 36px; /* chips, pagination buttons, logout */
+  --height-search: 40px;
+  --height-row-button: 32px; /* Cancel / Update / Delete in table rows */
+  --avatar-size: 36px;
+
+  --bar-height: 4px;
+  --bar-segment: 20px;
+  --dot-size: 8px; /* dot in front of a status */
+  --step-dot-size: 28px; /* circle in the tracking stepper */
+}

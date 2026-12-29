@@ -1,0 +1,34 @@
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  align-items: center;
+  justify-content: space-between;
+}
+
+.search {
+  position: relative;
+  flex: 0 1 340px;
+  min-width: 220px;
+}
+
+.icon {
+  position: absolute;
+  left: var(--space-3);
+  top: 13px;
+  color: var(--color-text-muted);
+}
+
+.input {
+  height: var(--height-input);
+  width: 100%;
+  border: var(--border-width) solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  padding: 0 var(--space-3) 0 2.375rem;
+  background-color: var(--color-surface);
+}
+
+.status {
+  flex: 0 1 200px;
+  min-width: 160px;
+}
