@@ -8,9 +8,13 @@ A courier web app for booking and tracking parcels between cities in Pakistan.
 
 Sending a parcel often means not knowing what it will cost, when it will arrive, or where it is after you hand it over. Kestrel answers all three: the sender sees the price and arrival date before booking, and anyone with the tracking ID can follow the parcel without an account.
 
+**Target users:** Individuals and small businesses shipping parcels between cities in Pakistan, plus recipients who want to check delivery status without creating an account.
+
 ## Unique Selling Point
 
 **Know the price and arrival date before you book, and share live tracking with one link.**
+
+Unlike existing courier apps that separate rate calculators from booking or force recipients to sign up to track packages, Kestrel puts pricing, ETA, and shareable tracking in one place:
 
 - **Live price:** the total updates as you enter the weight and choose a delivery type, with the breakdown shown.
 - **Estimated delivery date:** shown while booking and on the tracking page.
