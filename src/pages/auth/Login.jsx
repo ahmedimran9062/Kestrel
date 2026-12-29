@@ -57,7 +57,7 @@ export default function Login() {
         onChange={handleChange}
         error={fieldErrors.password}
       />
-      <Button size="full" type="submit" disabled={isLoading}>
+      <Button size="full" type="submit" isLoading={isLoading}>
         {isLoading ? "Logging in..." : "Log in"}
       </Button>
     </AuthCard>

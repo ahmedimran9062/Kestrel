@@ -67,7 +67,7 @@ export default function Register() {
         onChange={handleChange}
         error={fieldErrors.password}
       />
-      <Button size="full" type="submit" disabled={isLoading}>
+      <Button size="full" type="submit" isLoading={isLoading}>
         {isLoading ? "Creating account..." : "Create account"}
       </Button>
     </AuthCard>

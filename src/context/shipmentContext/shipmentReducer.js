@@ -2,13 +2,13 @@ export const initialState = {
   shipments: [],
   filterStatus: "All statuses",
   searchQuery: "",
-  isLoading: true,
+  loadedFor: null,
 };
 
 export function shipmentReducer(state, action) {
   switch (action.type) {
     case "SET_SHIPMENTS":
-      return { ...state, shipments: action.payload, isLoading: false };
+      return { ...state, shipments: action.payload, loadedFor: action.uid };
 
     case "ADD_SHIPMENT":
       return { ...state, shipments: [action.payload, ...state.shipments] };

@@ -5,6 +5,11 @@
 *::before,
 *::after {
   box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+::selection {
+  background-color: var(--color-ink);
+  color: white;
 }
 
 body {
@@ -39,12 +44,17 @@ a {
   text-decoration: none;
 }
 
-button,
+button {
+  font: inherit;
+  color: inherit;
+}
 input,
 select,
 textarea {
   font: inherit;
   color: inherit;
+  border: var(--focus-width) solid transparent;
+  transition: all 0.2s ease;
 }
 
 input::placeholder,
@@ -52,13 +62,10 @@ textarea::placeholder {
   color: var(--color-placeholder);
 }
 
-a:focus-visible,
-button:focus-visible,
 input:focus-visible,
 select:focus-visible,
 textarea:focus-visible {
-  outline: var(--focus-width) solid var(--color-focus);
-  outline-offset: 2px;
+  border: var(--focus-width) solid var(--color-ink);
 }
 
 .note {
@@ -76,4 +83,13 @@ textarea:focus-visible {
 .page-subtitle {
   margin-top: var(--space-1);
   color: var(--color-text-muted);
+}
+.fade-in {
+  animation: fade-in 0.35s ease backwards;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
 }

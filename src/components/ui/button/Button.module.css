@@ -9,6 +9,19 @@
   border-radius: var(--radius-sm);
   font-weight: 500;
   cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    transform 0.1s ease,
+    opacity 0.2s ease;
+}
+
+.button:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.button:focus-visible {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 2px;
 }
 
 .primary {
@@ -16,7 +29,7 @@
   color: var(--color-surface);
 }
 
-.primary:hover {
+.primary:hover:not(:disabled) {
   background-color: var(--color-ink-hover);
 }
 
@@ -26,7 +39,7 @@
   color: var(--color-ink);
 }
 
-.outline:hover {
+.outline:hover:not(:disabled) {
   background-color: var(--color-hover);
 }
 
@@ -38,7 +51,7 @@
   color: var(--color-ink);
 }
 
-.row:hover {
+.row:hover:not(:disabled) {
   background-color: var(--color-hover);
 }
 
@@ -49,7 +62,7 @@
   color: var(--color-danger);
 }
 
-.delete:hover {
+.delete:hover:not(:disabled) {
   background-color: var(--color-danger-hover);
 }
 
@@ -78,5 +91,42 @@
 
 .button:disabled {
   opacity: 0.6;
+  cursor: not-allowed;
+}
+.button.loading:disabled {
+  opacity: 0.85;
+  cursor: progress;
+}
+
+.spinner {
+  width: 1em;
+  height: 1em;
+  border: 2px solid currentColor;
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+.button.success:disabled {
+  opacity: 1;
   cursor: default;
+}
+
+.tick {
+  width: 0.4em;
+  height: 0.75em;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  animation: pop 0.25s ease;
+}
+
+@keyframes pop {
+  from {
+    transform: rotate(45deg) scale(0);
+  }
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
 }

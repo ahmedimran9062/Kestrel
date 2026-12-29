@@ -29,6 +29,7 @@
   padding: 9px var(--space-3);
   border-radius: var(--radius-sm);
   color: var(--color-text-soft);
+  transition: all 0.2s ease;
 }
 
 .link:hover {

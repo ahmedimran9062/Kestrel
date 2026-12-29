@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Card from "../../ui/card/Card";
 import FormField from "../../ui/formField/FormField";
 import Button from "../../ui/button/Button";
@@ -20,11 +20,20 @@ export default function UpdateStatusForm({ shipment, onSave, onClose }) {
       setValues({ ...values, [name]: value });
     }
   }
+  const [isSaved, setIsSaved] = useState(false);
+
+  useEffect(() => {
+    if (!isSaved) return;
+    const timer = setTimeout(onClose, 1000);
+    return () => clearTimeout(timer);
+  }, [isSaved, onClose]);
+
   async function handleSubmit(event) {
     event.preventDefault();
     setIsSaving(true);
-    await onSave(values.status, values.note);
+    const saved = await onSave(values.status, values.note);
     setIsSaving(false);
+    setIsSaved(saved);
   }
 
   return (
@@ -58,10 +67,14 @@ export default function UpdateStatusForm({ shipment, onSave, onClose }) {
         </div>
 
         <div className={styles.buttons}>
-          <Button type="submit" disabled={isSaving}>
-            {isSaving ? "Saving..." : "Save update"}
+          <Button type="submit" isLoading={isSaving} isSuccess={isSaved}>
+            {isSaving ? "Saving..." : isSaved ? "Saved" : "Save update"}
           </Button>
-          <Button variant="outline" onClick={onClose} disabled={isSaving}>
+          <Button
+            variant="outline"
+            onClick={onClose}
+            disabled={isSaving || isSaved}
+          >
             Cancel
           </Button>
         </div>

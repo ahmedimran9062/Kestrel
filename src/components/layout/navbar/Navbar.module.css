@@ -86,4 +86,7 @@
   .inner {
     padding: var(--space-3) var(--space-4);
   }
+  .name {
+    display: none;
+  }
 }

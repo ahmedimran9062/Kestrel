@@ -2,7 +2,7 @@
 
 A courier web app for booking and tracking parcels between cities in Pakistan.
 
-**Live demo:** [add your Vercel link here]
+**Live demo:** [kestrel-courier.vercel.app]
 
 ## Product Vision
 
@@ -108,16 +108,20 @@ src/
 
 ## Demo Accounts
 
-| Role     | Email            | Password            |
-| -------- | ---------------- | ------------------- |
-| Admin    | [admin email]    | [admin password]    |
-| Customer | [customer email] | [customer password] |
+| Role     | Email             | Password    |
+| -------- | ----------------- | ----------- |
+| Admin    | [admim@email.com] | [admin@123] |
+| Customer | [demo@email.com]  | [user@123]  |
 
 ## Screenshots
 
 | Home                          | Tracking                           |
 | ----------------------------- | ---------------------------------- |
 | ![Home](screenshots/home.png) | ![Tracking](screenshots/track.png) |
+
+| Login                           | Register                              |
+| ------------------------------- | ------------------------------------- |
+| ![Login](screenshots/login.png) | ![Register](screenshots/register.png) |
 
 | Customer dashboard                      | New shipment                                  |
 | --------------------------------------- | --------------------------------------------- |

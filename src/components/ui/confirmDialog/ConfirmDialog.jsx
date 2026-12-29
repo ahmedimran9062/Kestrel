@@ -1,3 +1,4 @@
+// oxlint-disable jsx-a11y/click-events-have-key-events jsx-a11y/no-static-element-interactions
 import Button from "../button/Button";
 import styles from "./ConfirmDialog.module.css";
 import { useEffect } from "react";
@@ -21,7 +22,7 @@ export default function ConfirmDialog({
     return () => window.removeEventListener("keydown", handleKeyDown);
   }, [onClose]);
   return (
-    <div className={styles.overlay} onClick={onClose}>
+    <div className={`${styles.overlay} fade-in`} onClick={onClose}>
       <div
         className={styles.dialog}
         onClick={(event) => event.stopPropagation()}
@@ -33,7 +34,7 @@ export default function ConfirmDialog({
           <Button variant="outline" onClick={onClose} disabled={isBusy}>
             {closeText}
           </Button>
-          <Button onClick={onConfirm} disabled={isBusy}>
+          <Button onClick={onConfirm} isLoading={isBusy}>
             {confirmText}
           </Button>
         </div>

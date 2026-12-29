@@ -7,6 +7,7 @@ export default function PriceSummary({
   total,
   onBook,
   isSaving,
+  isBooked,
   arrival,
 }) {
   return (
@@ -31,8 +32,8 @@ export default function PriceSummary({
       </table>
       <p className="note">Estimated delivery: {arrival}</p>
       <div className={styles.actions}>
-        <Button onClick={onBook} disabled={isSaving}>
-          {isSaving ? "Booking..." : "Book shipment"}
+        <Button onClick={onBook} isLoading={isSaving} isSuccess={isBooked}>
+          {isSaving ? "Booking..." : isBooked ? "Booked" : "Book shipment"}
         </Button>
         <Button variant="outline" to="/dashboard">
           Cancel

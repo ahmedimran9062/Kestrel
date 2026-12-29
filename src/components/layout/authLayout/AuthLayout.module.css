@@ -29,6 +29,7 @@
 .content {
   display: flex;
   flex-direction: column;
+  animation-delay: 0.3s;
 }
 
 @media (max-width: 768px) {

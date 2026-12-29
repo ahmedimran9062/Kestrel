@@ -6,10 +6,20 @@ export default function Button({
   size,
   to,
   className = "",
+  isLoading = false,
+  disabled = false,
+  isSuccess = false,
   children,
   ...rest
 }) {
-  const classes = [styles.button, styles[variant], styles[size], className].join(" ");
+  const classes = [
+    styles.button,
+    styles[variant],
+    styles[size],
+    isLoading ? styles.loading : "",
+    isSuccess ? styles.success : "",
+    className,
+  ].join(" ");
 
   if (to) {
     return (
@@ -20,7 +30,14 @@ export default function Button({
   }
 
   return (
-    <button className={classes} type="button" {...rest}>
+    <button
+      className={classes}
+      type="button"
+      disabled={disabled || isLoading || isSuccess}
+      {...rest}
+    >
+      {isLoading && <span className={styles.spinner} />}
+      {isSuccess && <span className={styles.tick} />}
       {children}
     </button>
   );

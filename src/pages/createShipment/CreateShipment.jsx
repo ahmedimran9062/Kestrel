@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import Card from "../../components/ui/card/Card";
 import FormField from "../../components/ui/formField/FormField";
@@ -32,7 +32,13 @@ export default function CreateShipment() {
   const [fieldErrors, setFieldErrors] = useState({});
   const [isSaving, setIsSaving] = useState(false);
   const [submitError, setSubmitError] = useState("");
+  const [isBooked, setIsBooked] = useState(false);
 
+  useEffect(() => {
+    if (!isBooked) return;
+    const timer = setTimeout(() => navigate("/dashboard"), 1000);
+    return () => clearTimeout(timer);
+  }, [isBooked, navigate]);
   const price = calculatePrice(values.weight, values.service.toLowerCase());
   const priceLines = [
     { label: `${values.service} base price`, amount: price.base },
@@ -87,7 +93,8 @@ export default function CreateShipment() {
         category: values.category,
         service: values.service,
       });
-      navigate("/dashboard");
+      setIsSaving(false);
+      setIsBooked(true);
     } catch (err) {
       console.error(err);
       setSubmitError("Could not book the shipment. Please try again.");
@@ -234,6 +241,7 @@ export default function CreateShipment() {
           total={price.total}
           onBook={handleSubmit}
           isSaving={isSaving}
+          isBooked={isBooked}
           arrival={estimatedDelivery(values.service)}
         />
       </div>

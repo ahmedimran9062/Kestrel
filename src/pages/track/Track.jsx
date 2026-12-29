@@ -54,8 +54,14 @@ export default function Track() {
           name="trackingId"
           defaultValue={trackingId}
         />
-        <Button size="medium" type="submit">
-          Track parcel
+        <Button
+          className={styles.submit}
+          size="medium"
+          type="submit"
+          isLoading={Boolean(isLoading)}
+          aria-label="Track parcel"
+        >
+          {isLoading ? null : "Track parcel"}
         </Button>
       </form>
 

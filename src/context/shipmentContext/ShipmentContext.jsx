@@ -44,10 +44,10 @@ export function ShipmentProvider({ children }) {
         const list = snapshot.docs.map((item) => item.data());
         list.sort((a, b) => b.createdAt - a.createdAt);
 
-        dispatch({ type: "SET_SHIPMENTS", payload: list });
+        dispatch({ type: "SET_SHIPMENTS", payload: list, uid });
       } catch (err) {
         console.error(err);
-        dispatch({ type: "SET_SHIPMENTS", payload: [] });
+        dispatch({ type: "SET_SHIPMENTS", payload: [], uid });
       }
     }
 
@@ -132,6 +132,7 @@ export function ShipmentProvider({ children }) {
     <ShipmentContext.Provider
       value={{
         ...state,
+        isLoading: Boolean(uid) && state.loadedFor !== uid,
         dispatch,
         addShipment,
         cancelShipment,

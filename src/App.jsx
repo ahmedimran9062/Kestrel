@@ -7,7 +7,7 @@ import Login from "./pages/auth/Login";
 import Register from "./pages/auth/Register";
 import Dashboard from "./pages/dashboard/Dashboard";
 import CreateShipment from "./pages/createShipment/CreateShipment";
-import Admin from "./pages/Admin";
+import Admin from "./pages/admin/Admin";
 import NotFound from "./pages/notFound/NotFound";
 import PublicRoute from "./components/routes/PublicRoute";
 import PrivateRoute from "./components/routes/PrivateRoute";
@@ -21,7 +21,6 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/track" element={<Track />} />
         <Route path="/track/:trackingId" element={<Track />} />
-        <Route element={<PublicRoute />}></Route>
       </Route>
       <Route element={<PublicRoute />}>
         <Route element={<AuthLayout />}>
